@@ -103,11 +103,11 @@
     "zustand": "^5.1.0"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.105",
-    "@ai-sdk/google": "4.0.121",
-    "@ai-sdk/openai": "^4.0.118",
-    "@ai-sdk/provider": "4.0.36",
-    "@ai-sdk/provider-utils": "5.0.75",
+    "@ai-sdk/anthropic": "4.0.121",
+    "@ai-sdk/google": "4.0.141",
+    "@ai-sdk/openai": "^4.0.136",
+    "@ai-sdk/provider": "4.0.41",
+    "@ai-sdk/provider-utils": "5.0.93",
     "@dagrejs/graphlib": "4.0.7",
     "@fontsource/geist-mono": "5.2.7",
     "@modelcontextprotocol/client": "^2.4.0",
